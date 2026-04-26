@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FC0000000000000000000101 /* FilterCameraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000011 /* FilterCameraApp.swift */; };
+		FC0000000000000000000102 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000012 /* AppCoordinator.swift */; };
+		FC0000000000000000000103 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000013 /* AppRoute.swift */; };
+		FC0000000000000000000104 /* UserDefaultsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000014 /* UserDefaultsService.swift */; };
+		FC0000000000000000000129 /* AdMobConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000060 /* AdMobConfig.swift */; };
+		FC0000000000000000000130 /* AdsVisibilityPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000061 /* AdsVisibilityPolicy.swift */; };
+		FC0000000000000000000131 /* InterstitialAdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000062 /* InterstitialAdManager.swift */; };
+		FC0000000000000000000132 /* NativeAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000063 /* NativeAdLoader.swift */; };
+		FC0000000000000000000133 /* NativeAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000064 /* NativeAdView.swift */; };
+		FC0000000000000000000105 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000015 /* PermissionManager.swift */; };
+		FC0000000000000000000106 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000016 /* AppColors.swift */; };
+		FC0000000000000000000107 /* AppFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000017 /* AppFonts.swift */; };
+		FC0000000000000000000108 /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000018 /* AppSpacing.swift */; };
+		FC0000000000000000000109 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000019 /* SplashView.swift */; };
+		FC0000000000000000000110 /* SplashViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000020 /* SplashViewModel.swift */; };
+		FC0000000000000000000128 /* SplashSticker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000039 /* SplashSticker.swift */; };
+		FC0000000000000000000111 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000021 /* OnboardingView.swift */; };
+		FC0000000000000000000112 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000022 /* OnboardingViewModel.swift */; };
+		FC0000000000000000000113 /* OnboardingStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000023 /* OnboardingStep.swift */; };
+		FC0000000000000000000114 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000024 /* PaywallView.swift */; };
+		FC0000000000000000000115 /* PaywallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000025 /* PaywallViewModel.swift */; };
+		FC0000000000000000000116 /* SubscriptionPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000026 /* SubscriptionPlan.swift */; };
+		FC0000000000000000000117 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000027 /* CameraView.swift */; };
+		FC0000000000000000000118 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000028 /* CameraPreviewView.swift */; };
+		FC0000000000000000000119 /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000029 /* CameraViewModel.swift */; };
+		FC0000000000000000000120 /* CameraSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000030 /* CameraSession.swift */; };
+		FC0000000000000000000121 /* VideoRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000031 /* VideoRecorder.swift */; };
+		FC0000000000000000000122 /* FilterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000032 /* FilterEngine.swift */; };
+		FC0000000000000000000123 /* RecordingDuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000033 /* RecordingDuration.swift */; };
+		FC0000000000000000000124 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000034 /* ResultView.swift */; };
+		FC0000000000000000000125 /* ResultViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000035 /* ResultViewModel.swift */; };
+		FC0000000000000000000126 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000036 /* PhotoLibrarySaver.swift */; };
+		FC0000000000000000000127 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000037 /* Assets.xcassets */; };
+		FC0000000000000000000134 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = FC0000000000000000000302 /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FC0000000000000000000004 /* FilterCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FilterCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC0000000000000000000011 /* FilterCameraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterCameraApp.swift; sourceTree = "<group>"; };
+		FC0000000000000000000012 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		FC0000000000000000000013 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		FC0000000000000000000014 /* UserDefaultsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsService.swift; sourceTree = "<group>"; };
+		FC0000000000000000000060 /* AdMobConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdMobConfig.swift; sourceTree = "<group>"; };
+		FC0000000000000000000061 /* AdsVisibilityPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsVisibilityPolicy.swift; sourceTree = "<group>"; };
+		FC0000000000000000000062 /* InterstitialAdManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialAdManager.swift; sourceTree = "<group>"; };
+		FC0000000000000000000063 /* NativeAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdLoader.swift; sourceTree = "<group>"; };
+		FC0000000000000000000064 /* NativeAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000015 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		FC0000000000000000000016 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		FC0000000000000000000017 /* AppFonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFonts.swift; sourceTree = "<group>"; };
+		FC0000000000000000000018 /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		FC0000000000000000000019 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000020 /* SplashViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000039 /* SplashSticker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashSticker.swift; sourceTree = "<group>"; };
+		FC0000000000000000000021 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000022 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000023 /* OnboardingStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingStep.swift; sourceTree = "<group>"; };
+		FC0000000000000000000024 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000025 /* PaywallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallViewModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000026 /* SubscriptionPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionPlan.swift; sourceTree = "<group>"; };
+		FC0000000000000000000027 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000028 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000029 /* CameraViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000030 /* CameraSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSession.swift; sourceTree = "<group>"; };
+		FC0000000000000000000031 /* VideoRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoRecorder.swift; sourceTree = "<group>"; };
+		FC0000000000000000000032 /* FilterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterEngine.swift; sourceTree = "<group>"; };
+		FC0000000000000000000033 /* RecordingDuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingDuration.swift; sourceTree = "<group>"; };
+		FC0000000000000000000034 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000035 /* ResultViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultViewModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000036 /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaver.swift; sourceTree = "<group>"; };
+		FC0000000000000000000037 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FC0000000000000000000038 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FC0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC0000000000000000000134 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FC0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000011 /* FilterCameraApp.swift */,
+				FC0000000000000000000040 /* App */,
+				FC0000000000000000000041 /* Core */,
+				FC0000000000000000000042 /* Features */,
+				FC0000000000000000000043 /* Resources */,
+				FC0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000004 /* FilterCamera.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000040 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000012 /* AppCoordinator.swift */,
+				FC0000000000000000000013 /* AppRoute.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000041 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000052 /* Ads */,
+				FC0000000000000000000044 /* Storage */,
+				FC0000000000000000000045 /* Permissions */,
+				FC0000000000000000000046 /* DesignSystem */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000052 /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000060 /* AdMobConfig.swift */,
+				FC0000000000000000000061 /* AdsVisibilityPolicy.swift */,
+				FC0000000000000000000062 /* InterstitialAdManager.swift */,
+				FC0000000000000000000063 /* NativeAdLoader.swift */,
+				FC0000000000000000000064 /* NativeAdView.swift */,
+			);
+			path = Ads;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000042 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000047 /* Splash */,
+				FC0000000000000000000048 /* Onboarding */,
+				FC0000000000000000000049 /* Paywall */,
+				FC0000000000000000000050 /* Camera */,
+				FC0000000000000000000051 /* Result */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000043 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000037 /* Assets.xcassets */,
+				FC0000000000000000000038 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000044 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000014 /* UserDefaultsService.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000045 /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000015 /* PermissionManager.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000046 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000016 /* AppColors.swift */,
+				FC0000000000000000000017 /* AppFonts.swift */,
+				FC0000000000000000000018 /* AppSpacing.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000047 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000019 /* SplashView.swift */,
+				FC0000000000000000000020 /* SplashViewModel.swift */,
+				FC0000000000000000000039 /* SplashSticker.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000048 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000021 /* OnboardingView.swift */,
+				FC0000000000000000000022 /* OnboardingViewModel.swift */,
+				FC0000000000000000000023 /* OnboardingStep.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000049 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000024 /* PaywallView.swift */,
+				FC0000000000000000000025 /* PaywallViewModel.swift */,
+				FC0000000000000000000026 /* SubscriptionPlan.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000050 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000027 /* CameraView.swift */,
+				FC0000000000000000000028 /* CameraPreviewView.swift */,
+				FC0000000000000000000029 /* CameraViewModel.swift */,
+				FC0000000000000000000030 /* CameraSession.swift */,
+				FC0000000000000000000031 /* VideoRecorder.swift */,
+				FC0000000000000000000032 /* FilterEngine.swift */,
+				FC0000000000000000000033 /* RecordingDuration.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		FC0000000000000000000051 /* Result */ = {
+			isa = PBXGroup;
+			children = (
+				FC0000000000000000000034 /* ResultView.swift */,
+				FC0000000000000000000035 /* ResultViewModel.swift */,
+				FC0000000000000000000036 /* PhotoLibrarySaver.swift */,
+			);
+			path = Result;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC0000000000000000000005 /* FilterCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0000000000000000000010 /* Build configuration list for PBXNativeTarget "FilterCamera" */;
+			buildPhases = (
+				FC0000000000000000000006 /* Sources */,
+				FC0000000000000000000007 /* Frameworks */,
+				FC0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FilterCamera;
+			packageProductDependencies = (
+				FC0000000000000000000302 /* GoogleMobileAds */,
+			);
+			productName = FilterCamera;
+			productReference = FC0000000000000000000004 /* FilterCamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					FC0000000000000000000005 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = FC0000000000000000000009 /* Build configuration list for PBXProject "FilterCamera" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FC0000000000000000000002;
+			packageReferences = (
+				FC0000000000000000000301 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = FC0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC0000000000000000000005 /* FilterCamera */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC0000000000000000000127 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC0000000000000000000101 /* FilterCameraApp.swift in Sources */,
+				FC0000000000000000000102 /* AppCoordinator.swift in Sources */,
+				FC0000000000000000000103 /* AppRoute.swift in Sources */,
+				FC0000000000000000000104 /* UserDefaultsService.swift in Sources */,
+				FC0000000000000000000129 /* AdMobConfig.swift in Sources */,
+				FC0000000000000000000130 /* AdsVisibilityPolicy.swift in Sources */,
+				FC0000000000000000000131 /* InterstitialAdManager.swift in Sources */,
+				FC0000000000000000000132 /* NativeAdLoader.swift in Sources */,
+				FC0000000000000000000133 /* NativeAdView.swift in Sources */,
+				FC0000000000000000000105 /* PermissionManager.swift in Sources */,
+				FC0000000000000000000106 /* AppColors.swift in Sources */,
+				FC0000000000000000000107 /* AppFonts.swift in Sources */,
+				FC0000000000000000000108 /* AppSpacing.swift in Sources */,
+				FC0000000000000000000109 /* SplashView.swift in Sources */,
+				FC0000000000000000000110 /* SplashViewModel.swift in Sources */,
+				FC0000000000000000000128 /* SplashSticker.swift in Sources */,
+				FC0000000000000000000111 /* OnboardingView.swift in Sources */,
+				FC0000000000000000000112 /* OnboardingViewModel.swift in Sources */,
+				FC0000000000000000000113 /* OnboardingStep.swift in Sources */,
+				FC0000000000000000000114 /* PaywallView.swift in Sources */,
+				FC0000000000000000000115 /* PaywallViewModel.swift in Sources */,
+				FC0000000000000000000116 /* SubscriptionPlan.swift in Sources */,
+				FC0000000000000000000117 /* CameraView.swift in Sources */,
+				FC0000000000000000000118 /* CameraPreviewView.swift in Sources */,
+				FC0000000000000000000119 /* CameraViewModel.swift in Sources */,
+				FC0000000000000000000120 /* CameraSession.swift in Sources */,
+				FC0000000000000000000121 /* VideoRecorder.swift in Sources */,
+				FC0000000000000000000122 /* FilterEngine.swift in Sources */,
+				FC0000000000000000000123 /* RecordingDuration.swift in Sources */,
+				FC0000000000000000000124 /* ResultView.swift in Sources */,
+				FC0000000000000000000125 /* ResultViewModel.swift in Sources */,
+				FC0000000000000000000126 /* PhotoLibrarySaver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FC0000000000000000000301 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FC0000000000000000000302 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC0000000000000000000301 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FC0000000000000000000201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FC0000000000000000000202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FC0000000000000000000203 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9NQMKGZ43G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.volio.filtercamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FC0000000000000000000204 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9NQMKGZ43G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.volio.filtercamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FC0000000000000000000009 /* Build configuration list for PBXProject "FilterCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC0000000000000000000201 /* Debug */,
+				FC0000000000000000000202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC0000000000000000000010 /* Build configuration list for PBXNativeTarget "FilterCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC0000000000000000000203 /* Debug */,
+				FC0000000000000000000204 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FC0000000000000000000001 /* Project object */;
+}

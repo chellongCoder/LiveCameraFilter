@@ -129,6 +129,8 @@ private struct SplashHeroLayer: View {
 private struct SplashLoadingLayer: View {
     let loadingDuration: TimeInterval
 
+    private let progressStepCount = 10
+
     @State private var progress: Double = 0
 
     var body: some View {
@@ -151,13 +153,33 @@ private struct SplashLoadingLayer: View {
             }
             .padding(.bottom, 200)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
-            .onAppear {
-                withAnimation(.linear(duration: loadingDuration)) {
-                    progress = 1.0
-                }
+            .task(id: loadingDuration) {
+                await runProgress()
             }
         } else {
             // Fallback on earlier versions
+        }
+    }
+
+    @MainActor
+    private func runProgress() async {
+        progress = 0
+
+        guard loadingDuration > 0 else {
+            progress = 1
+            return
+        }
+
+        let stepDuration = loadingDuration / Double(progressStepCount)
+
+        for step in 1...progressStepCount {
+            do {
+                try await Task.sleep(for: .seconds(stepDuration))
+            } catch {
+                return
+            }
+
+            progress = Double(step) / Double(progressStepCount)
         }
     }
 }

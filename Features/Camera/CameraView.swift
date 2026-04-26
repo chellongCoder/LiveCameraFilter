@@ -7,9 +7,9 @@ struct CameraView: View {
 
     var body: some View {
         ZStack {
-            // Full-screen camera preview
+            // Full-screen camera preview (filtered via MetalPreviewView)
             Color.black.ignoresSafeArea()
-            CameraPreviewView(session: viewModel.session.session)
+            MetalCameraPreviewView(previewView: viewModel.previewView)
                 .ignoresSafeArea()
 
             VStack(spacing: 0) {
@@ -31,12 +31,10 @@ struct CameraView: View {
                 .padding(.bottom, AppSpacing.xl)
             }
         }
-        // Navigate to Result when video is ready
         .onChange(of: viewModel.recordedVideoURL) { url in
             guard let url else { return }
             coordinator.go(.result(url))
         }
-        // Sync timer label when user changes duration before recording
         .onChange(of: viewModel.selectedDuration) { _ in
             viewModel.updateTimerForDuration()
         }
@@ -63,7 +61,6 @@ private struct CameraTopBar: View {
 
     var body: some View {
         HStack(alignment: .center) {
-            // Recording indicator + countdown
             if isRecording {
                 HStack(spacing: 6) {
                     Circle()
@@ -80,7 +77,6 @@ private struct CameraTopBar: View {
 
             Spacer()
 
-            // Flip camera button
             Button(action: onFlip) {
                 Image(systemName: "arrow.triangle.2.circlepath.camera")
                     .font(.system(size: 22, weight: .medium))
@@ -109,10 +105,7 @@ private struct CameraBottomControls: View {
 
     var body: some View {
         VStack(spacing: AppSpacing.lg) {
-            // Duration picker
             DurationPicker(selected: $selectedDuration, disabled: isRecording)
-
-            // Record button
             RecordButton(isRecording: isRecording, action: onRecord)
         }
     }
@@ -156,12 +149,10 @@ private struct RecordButton: View {
     var body: some View {
         Button(action: action) {
             ZStack {
-                // Outer white ring
                 Circle()
                     .stroke(.white, lineWidth: 4)
                     .frame(width: 80, height: 80)
 
-                // Inner: red circle (idle) or red rounded rect (recording)
                 if isRecording {
                     RoundedRectangle(cornerRadius: 8, style: .continuous)
                         .fill(Color.red)
